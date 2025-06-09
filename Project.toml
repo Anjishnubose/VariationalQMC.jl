@@ -1,0 +1,13 @@
+name = "VariationalQMC"
+uuid = "6a412f80-7f87-441e-bc42-859189ee0982"
+authors = ["Anjishnu Bose"]
+version = "1.0.0-DEV"
+
+[compat]
+julia = "1.10"
+
+[extras]
+Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
+
+[targets]
+test = ["Test"]
